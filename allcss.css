@@ -1,0 +1,198 @@
+/* 1. GLOBAL STYLES */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #f4f7fa;
+    color: #1a1a1a;
+    animation: all 0.3s ease;
+}
+a{
+    text-decoration: none;
+    color: #007bff;
+    transition: 0.3s;
+}
+a:hover{
+    color: #4338ca;
+}
+
+/* 2. HEADER */
+header{
+    background: linear-gradient(135deg , #4f46e5 , #818cf8);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+header h1{
+    font-size: 3rem;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.2);
+}
+
+/* 3. NAVIGATION */
+nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+nav a{
+    padding: 12px 25px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: #e0e7ff;
+    color: #4f46e5;
+    transition: all 0.3s;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+nav a:hover{
+    background: #4f46e5;
+    color: white;
+    transform: translate(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* 4. SECTIONS */
+section{
+    background: white;
+    margin: 20px auto;
+    padding: 30px 35px;
+    border-radius: 25px;
+    max-width: 1000px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s , box-shadow 0.3s;
+}
+section:hover{
+    transform: translate(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* 5. LISTS */
+ul , ol{
+    margin-left: 25px;
+}
+li{
+    margin: 8px 0;
+}
+
+/* 6. TABLES */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+th , td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+th{
+    background: linear-gradient(135deg , #4f46e5 , #818cf8);
+    color: white;
+    font-weight: 600;
+}
+tr:nth-child(even){
+    background-color: #f3f4ff;
+}
+tr:hover{
+    background-color: #dbe4ff;
+}
+
+/* 7. FORMS */
+form input , form textarea , form select , form button{
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+form input:focus , form textarea:focus , form select:focus{
+    border-color: #4f46e5;
+    box-shadow: 0 0 12px rgba(79,70,229,0.3);
+    outline: none;
+}
+form button{
+    background: linear-gradient(135deg , #4f46e5 , #818cf8);
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+font button:hover{
+    background: linear-gradient(135deg , #4338ca , #4f46e5);
+    transform: translate(-2px);
+}
+
+/* 8. MULTIMEDIA */
+img , video , audio{
+    max-width: 100%;
+    border-radius: 20px;
+    margin: 15px 0;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* 9. SEMANTIC TAGS */
+article{
+    padding: 18px;
+    background: #f8f9ff;
+    border-left: 6px solid #4f46e5;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+aside{
+    background: #e0e7ff;
+    padding: 20px;
+    border-left: 6px solid #4f46e5;
+    margin: 20px 0;
+    border-radius: 18px;
+}
+footer{
+    text-align: center;
+    padding: 25px;
+    background: linear-gradient(135deg , #4f46e5 , #818cf8);
+    color: white;
+    font-weight: 600;
+    border-radius: 20px;
+    margin-top: 30px;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+}
+
+/* 10. ANIMATIONS */
+@keyframes fadeIn{
+    from{ opacity: 0;}
+    to{ opacity: 1;}
+}
+body{
+    animation: fadeIn 1s ease-in;
+}
+
+/* 11. RESPONSIVE DESIGN */
+@media (max-width: 768px){
+    nav{
+        flex-direction: column;
+        gap: 15px;
+    }
+    header h1{
+        font-size: 2.2rem;
+    }
+    section h2{
+        font-size: 1.6rem;
+    }
+    form input , form textarea , form select , form button{
+        padding: 12px;
+    }
+}
